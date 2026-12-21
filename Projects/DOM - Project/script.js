@@ -127,4 +127,21 @@ document.getElementById("createBtn").addEventListener("click", function(){
   console.log("created");
 });
 
+// addEventListener
+const eventBtn = document.getElementById("eventBtn");
+ 
+function showMessage(){
+    document.getElementById("evenResult").textContent = "Button Clicked!";
+}
+
+eventBtn.addEventListener("click", showMessage);
+
+// removeEventListener
+const removeBtn = document.getElementById("removeEventBtn");
+
+removeBtn.addEventListener("click", function(){
+    eventBtn.removeEventListener("click", showMessage);
+    document.getElementById("evenResult").textContent = "Event Listener Removed!";
+}   
+
 
