@@ -9,6 +9,19 @@ body {
     font-family: Arial, sans-serif;
     background: #f1f5f9;
     padding: 20px;
+    color: #1f2937;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#topNav {
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    margin: -20px -20px 20px;
+    padding: 5px 15px;
+    background: #e2e8f0;
 }
 
 
@@ -25,6 +38,30 @@ section {
     max-width: 700px;
     border-radius: 10px;
     box-shadow: 0 2px 8px #0002;
+}
+
+body.dark-mode {
+    background: #111827;
+    color: #f9fafb;
+}
+
+body.dark-mode #topNav {
+    background: #1f2937;
+}
+
+body.dark-mode section {
+    background: #1f2937;
+}
+
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #93c5fd;
+}
+
+body.dark-mode input {
+    background: #374151;
+    color: #f9fafb;
+    border: 1px solid #6b7280;
 }
 
 

@@ -131,17 +131,24 @@ document.getElementById("createBtn").addEventListener("click", function(){
 const eventBtn = document.getElementById("eventBtn");
  
 function showMessage(){
-    document.getElementById("evenResult").textContent = "Button Clicked!";
+    document.getElementById("eventResult").textContent = "Clicked";
 }
 
 eventBtn.addEventListener("click", showMessage);
 
 // removeEventListener
-const removeBtn = document.getElementById("removeEventBtn");
+const removeBtn = document.getElementById("removeEvent");
 
 removeBtn.addEventListener("click", function(){
     eventBtn.removeEventListener("click", showMessage);
-    document.getElementById("evenResult").textContent = "Event Listener Removed!";
-}   
+    document.getElementById("eventResult").textContent = "Waiting for event...";
+});
 
+const modeToggle = document.getElementById("modeToggle");
+
+modeToggle.addEventListener("click", function(){
+    const isDarkMode = document.body.classList.toggle("dark-mode");
+    modeToggle.textContent = isDarkMode ? "Mode: Dark" : "Mode: Light";
+    modeToggle.setAttribute("aria-pressed", String(isDarkMode));
+});
 
