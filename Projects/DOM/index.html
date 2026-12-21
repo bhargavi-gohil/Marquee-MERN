@@ -1,0 +1,221 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS DOM Practice</title>
+</head>
+<body>
+    <h1 id="heading">JavaScript DOM Practice</h1>
+
+
+    <section>
+        <h2>1. Selecting Elements</h2>
+        <p id="demo">Hello DOM</p>
+        <p class="text">First Paragraph</p>
+        <p class="text">Second Paragraph</p>
+
+
+        <h3>Heading One</h3>
+        <h3>Heading Two</h3>
+
+
+        <button id="selectBtn">Test Selectors</button>
+    </section>
+
+
+    <section>
+        <h2>3. ClassList</h2>
+        <p id="addClass">Add Class</p>
+        <button id="removeClass">Remove Class</button>
+        <button id="toggleClass">Toggle Class</button>
+        <button id="checkClass">Check Class</button>
+    </section>
+
+
+    <section>
+        <h2>4. Create and Remove Elements</h2>
+
+
+        <div id ="container">
+            <p>Existing Paragraph</p>
+        </div>
+
+
+        <button id="createBtn">Create Element</button>
+        <button id="appendBtn">Append Text</button>
+        <button id="removeBtn">Remove Element</button>
+        <button id="removeChildBtn">Remove Child</button>
+
+
+    </section>
+
+
+    <section>
+        <h2>5. Attributes</h2>
+        <input type="text" id="field" placeholder="Enter Something">
+
+
+        <button id="setAttr">Set Attributes</button>
+        <button id="getAttr">Get Attributes</button>
+        <button id="removeAttr">Remove Attributes</button>
+    </section>
+
+
+    <section>
+        <h2>6. Events</h2>
+        <button id="eventBtn">Click Me</button>
+        <button id="removeEvent">Remove Event Listener</button>
+        <p id="evenResult">Watiing for event....</p>
+    </section>
+
+
+    <section>
+        <h2>7. Dom Traversal</h2>
+        <div id="parent">
+            <p id="">Child One</p>
+            <p id="">Child Two</p>
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>JavaScript DOM Practice</title>
+                <link rel="stylesheet" href="style.css">
+            </head>
+            <body>
+           
+                <h1 id="heading">JavaScript DOM Practice</h1>
+           
+                <!-- 1-5: Selecting Elements -->
+                <section>
+                    <h2>1. Selecting Elements</h2>
+           
+                    <p id="demo">Hello DOM</p>
+           
+                    <p class="text">First Paragraph</p>
+                    <p class="text">Second Paragraph</p>
+           
+                    <h3>Heading One</h3>
+                    <h3>Heading Two</h3>
+           
+                    <button id="selectBtn">Test Selectors</button>
+                </section>
+           
+                <!-- 6-10: Content and Styling -->
+                <section>
+                    <h2>2. Content and Styling</h2>
+           
+                    <p id="content">Original Content</p>
+           
+                    <input type="text" id="username" placeholder="Enter name">
+           
+                    <button id="contentBtn">Change Content</button>
+                    <button id="styleBtn">Change Style</button>
+                </section>
+           
+                <!-- 11-14: classList -->
+                <section>
+                    <h2>3. ClassList</h2>
+           
+                    <p id="box">This is a CSS box</p>
+           
+                    <button id="addClass">Add Class</button>
+                    <button id="removeClass">Remove Class</button>
+                    <button id="toggleClass">Toggle Class</button>
+                    <button id="checkClass">Check Class</button>
+                </section>
+           
+                <!-- 15-20: Creating and Removing Elements -->
+                <section>
+                    <h2>4. Create and Remove Elements</h2>
+           
+                    <div id="container">
+                        <p>Existing Paragraph</p>
+                    </div>
+           
+                    <button id="createBtn">Create Element</button>
+                    <button id="appendBtn">Append Text</button>
+                    <button id="removeBtn">Remove Element</button>
+                    <button id="removeChildBtn">Remove Child</button>
+                </section>
+           
+                <!-- 21-23: Attributes -->
+                <section>
+                    <h2>5. Attributes</h2>
+           
+                    <input type="text" id="field" placeholder="Enter something">
+           
+                    <button id="setAttr">Set Attribute</button>
+                    <button id="getAttr">Get Attribute</button>
+                    <button id="removeAttr">Remove Attribute</button>
+                </section>
+           
+                <!-- 24-25: Events -->
+                <section>
+                    <h2>6. Events</h2>
+           
+                    <button id="eventBtn">Click Me</button>
+                    <button id="removeEvent">Remove Event Listener</button>
+                    <p id="eventResult">Waiting for event...</p>
+                </section>
+           
+                <!-- 26-33: DOM Traversal -->
+                <section>
+                    <h2>7. DOM Traversal</h2>
+           
+                    <div id="parent">
+                        <p id="child1">Child One</p>
+                        <p id="child2">Child Two</p>
+                        <p id="child3">Child Three</p>
+                    </div>
+           
+                    <button id="traversalBtn">Check Traversal</button>
+                    <button id="closestBtn">Find Closest Section</button>
+                    <button id="matchesBtn">Check Matches</button>
+                </section>
+           
+                <!-- 34-38: Document Properties -->
+                <section>
+                    <h2>8. Document Properties</h2>
+           
+                    <form id="myForm">
+                        <input type="text" placeholder="Your name">
+                        <button type="submit">Submit Form</button>
+                    </form>
+           
+                    <img src="https://placehold.co/150x80" alt="Demo image">
+           
+                    <button id="documentBtn">Check Document</button>
+                </section>
+           
+                <!-- 39-40: Advanced DOM -->
+                <section>
+                    <h2>9. Advanced DOM</h2>
+           
+                    <div id="advancedBox">
+                        <p>Original Element</p>
+                    </div>
+           
+                    <button id="insertBtn">Insert HTML</button>
+                    <button id="cloneBtn">Clone Element</button>
+                </section>
+           
+                <script src="script.js"></script>
+            </body>
+            </html>
+           
+            <p id="">Child Three</p>
+        </div>
+
+
+        <button id="traversalBtn">Check Traversal</button>
+        <button id="closeBtn">Find Closest Section</button>
+        <button id="matchesBtn">Check Match</button>
+    </section>
+   
+    <section>
+
+
+    </section>
+</body>
+</html>
