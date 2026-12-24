@@ -152,3 +152,27 @@ modeToggle.addEventListener("click", function(){
     modeToggle.setAttribute("aria-pressed", String(isDarkMode));
 });
 
+// ParentElement
+const childElement = document.getElementById("child-3");
+const parentElement = childElement.parentElement;
+console.log(parentElement);
+
+// children
+const parent = document.getElementById("parent");
+const children = parent.children;
+console.log(children);
+
+// firstElementChild
+const firstChild = parent.firstElementChild;
+console.log(firstChild);
+
+// lastElementChild
+const lastChild = parent.lastElementChild;
+console.log(lastChild);
+
+// previousElementSibling
+const secondChild = document.getElementById("child2");
+const previousSibling = secondChild.previousElementSibling;
+console.log(previousSibling);
+
+// 
