@@ -8,10 +8,14 @@
 </head>
 <body>
     <script>
-        const users = []
+        const users = ["bhargavi"]
         // setItem
+        localStorage.setItem('users', JSON.stringify(users))
         // removeItem
+        localStorage.removeItem('users')
         // getItem
+        const data = JSON.parse(localStorage.getItem('users'))
+        console.log(data)
     </script>
 </body>
 </html>

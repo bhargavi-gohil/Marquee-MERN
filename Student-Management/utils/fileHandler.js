@@ -33,5 +33,15 @@ function readStudentAsync(callback) {
         }
     });
 }
+// Asynchronous writing
+function writeStudentAsync(student,callback) {
+    const data = JSON.stringify()
+}
+
 // export fun
-module.exports = { readStudent, writeStudent, readStudentAsync};
+module.exports = {
+    readStudent,
+    writeStudent,
+    readStudentAsync
+    
+};
